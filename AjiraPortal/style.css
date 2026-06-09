@@ -1,0 +1,129 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+    color: #222;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body.auth-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f4f4f4;
+}
+
+.auth-card {
+    width: min(420px, 92vw);
+    padding: 28px;
+    border-radius: 12px;
+    background: white;
+    border: 1px solid #ddd;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.auth-card h2,
+.auth-card p {
+    color: #0a3d62;
+    text-align: center;
+}
+
+.auth-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.auth-card input,
+.auth-card textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background: white;
+    color: #222;
+}
+
+.auth-card button {
+    width: 100%;
+    padding: 12px 14px;
+    border: none;
+    border-radius: 8px;
+    background: #0a3d62;
+    color: white;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.auth-card button:hover {
+    background: #0d4d7a;
+}
+
+header {
+    background: #0a3d62;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px;
+    background: white;
+}
+
+.hero h1 {
+    font-size: 30px;
+    color: #222;
+}
+
+.buttons button,
+.hero button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    background: #0a3d62;
+    color: white;
+    cursor: pointer;
+}
+
+.questions {
+    padding: 20px;
+}
+
+.question-box {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 5px solid #0a3d62;
+}
+
+.question-box h3 a {
+    text-decoration: none;
+    color: #0a3d62;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #0a3d62;
+    color: white;
+}
